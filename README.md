@@ -26,6 +26,21 @@ An AI coding workspace for Windows, built with Flutter and Dart.
 - Multi-provider AI support, plugins, MCP, and subagents
 - Workspace trust, approvals, checkpoints, and change review
 
+## More projects
+
+| Project | What it does | Stack / focus |
+|---|---|---|
+| [Mentaya](https://github.com/daffaar01/mentaya) | Digital living map for tourism, food, UMKM, and stories from Sampit | Interactive city platform |
+| [SIRAWA](https://github.com/daffaar01/SIRAWA) | Community information system for RT/RW administration | Laravel, Next.js, PostgreSQL, Redis |
+| [KoperasiNU](https://github.com/daffaar01/KoperasiNU) | Cooperative management for members, savings, loans, reports, and audit logs | Next.js, React, Laravel, MySQL |
+| [Financenote](https://github.com/daffaar01/Financenote) | Offline personal finance app with budgets, savings goals, debts, and reminders | Flutter, SQLite |
+| [Catat Keuangan](https://github.com/daffaar01/catatkeuangan-laravel13) | Personal finance platform with wallets, budgets, recurring transactions, and REST API | Laravel, Blade, Next.js |
+| [YounzConverter](https://github.com/daffaar01/YounzConverter) | Web converter MVP with separate frontend and backend | Next.js, Laravel |
+| [Kopi Pagaralam](https://github.com/daffaar01/kopi-pagaralam) | Cinematic coffee e-commerce experience | Next.js, React, Tailwind |
+
+All public projects are now maintained under
+[github.com/daffaar01](https://github.com/daffaar01?tab=repositories).
+
 ## Tech I work with
 
 <p>
